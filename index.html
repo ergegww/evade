@@ -26,7 +26,7 @@
 
 <p>MewgicPixel(이하 "운영자")은 모바일/웹 게임 <b>EVADE</b>(이하 "게임")를 제공하며, 이용자의 개인정보를 소중히 여기고 관련 법령을 준수합니다. 본 방침은 게임이 어떤 정보를 어떤 목적으로 처리하는지 설명합니다.</p>
 
-<div class="note">요약: 게임은 회원가입·이름·이메일·전화번호·위치 정보를 요구하지 않으며, Google 계정 로그인 기능도 없습니다. 랭킹 기능을 위해 익명 식별자와 닉네임·최고 기록이 서버에 저장되며, 백업 코드를 만들면 게임 진행 데이터도 서버에 저장됩니다. 앱에는 Google AdMob SDK가 포함되어 실제 전면·보상형 광고가 표시됩니다.</div>
+<div class="note">요약: 게임은 회원가입·이름·이메일·전화번호·정확한 위치 정보를 요구하지 않으며, Google 계정 로그인 기능도 없습니다. 랭킹 기능을 위해 익명 식별자와 닉네임·최고 기록이 서버에 저장되며, 백업 코드를 만들면 게임 진행 데이터도 서버에 저장됩니다. 앱에는 Google AdMob SDK가 포함되어 실제 전면·보상형 광고가 표시됩니다.</div>
 
 <h2>1. 수집·처리하는 정보</h2>
 <table>
@@ -34,7 +34,7 @@
 <tr><td>기기 내 저장 데이터</td><td>보유 코인, 보유/선택한 스킨, 옵션(파티클·화면 흔들림·언어·글자 크기·효과음·배경음악·곡 선택), 닉네임, 조작 안내 확인 여부, 최고 생존 기록, 플레이 횟수, 광고 표시 간격 계산용 누적 플레이 시간, 평점 요청 상태, 백업 코드, 마지막 백업 시각</td><td>게임 진행 상태 유지, 기능 제공</td><td>이용자 기기의 브라우저 저장소(localStorage). 랭킹에 등록하거나 백업 기능을 사용할 때 해당 데이터가 서버로 전송됨</td></tr>
 <tr><td>랭킹 데이터</td><td>Firebase 익명 로그인으로 생성된 임의의 사용자 ID, 이용자가 직접 입력한 닉네임(최대 12자), 최고 생존 시간(초), 기록 갱신 시각</td><td>전 세계 랭킹 표시</td><td>Google Firebase(Authentication, Realtime Database)</td></tr>
 <tr><td>백업 데이터(선택)</td><td>백업 코드, 보석, 보유/선택한 스킨, 최고 기록, 닉네임, 설정(파티클·화면 흔들림·언어), 플레이 횟수, 평점 요청 상태, 갱신 시각</td><td>기기 변경·재설치 시 데이터 복구</td><td>Google Firebase(Realtime Database)</td></tr>
-<tr><td>광고 관련 정보</td><td>IP 주소, Android 광고 ID, 앱 세트 ID, 광고 상호작용(앱 실행·탭·영상 시청) 및 진단 정보 등 Google AdMob SDK가 자동 수집하는 정보</td><td>실제 전면·보상형 광고 제공, 성과 측정, 부정 사용 방지</td><td>Google 및 광고 서비스 제공사 (TLS 암호화 전송)</td></tr>
+<tr><td>광고 관련 정보</td><td>IP 주소(대략적인 위치 추정에 사용될 수 있음), 비정상 종료 로그, Android 광고 ID, 앱 세트 ID, 광고 상호작용(앱 실행·탭·영상 시청) 및 진단 정보 등 Google AdMob SDK가 자동 수집하는 정보</td><td>실제 전면·보상형 광고 제공, 성과 측정, 부정 사용 방지</td><td>Google 및 광고 서비스 제공사 (TLS 암호화 전송)</td></tr>
 <tr><td>자동 수집 정보</td><td>IP 주소, 접속 로그, 기기·브라우저 정보</td><td>서비스 제공, 보안, 오류 방지</td><td>Google(Firebase, Google Fonts), Pixabay(배경음악) 등 서비스 제공사</td></tr>
 </table>
 <p>운영자는 이름, 이메일, 전화번호, 정확한 위치, 연락처, 사진 등 이용자를 직접 식별할 수 있는 정보를 수집하지 않으며, Google 계정 연결이나 소셜 로그인 기능도 제공하지 않습니다. 랭킹은 Firebase 익명 로그인(게스트) 방식으로만 동작합니다.</p>
@@ -97,7 +97,7 @@
 
 <p>MewgicPixel (hereinafter "the Operator") provides the mobile/web game <b>EVADE</b> (hereinafter "the Game") and respects users' personal information. This policy explains what information the Game processes and for what purposes.</p>
 
-<div class="note">Summary: The Game does not require sign-up, name, email, phone number, or location, and it has no Google account sign-in. An anonymous identifier, nickname, and best record are stored on a server for the ranking feature. If you create a backup code, game progress data is also stored on the server. The app includes the Google AdMob SDK and displays real interstitial and rewarded ads.</div>
+<div class="note">Summary: The Game does not require sign-up, name, email, phone number, or precise location, and it has no Google account sign-in. An anonymous identifier, nickname, and best record are stored on a server for the ranking feature. If you create a backup code, game progress data is also stored on the server. The app includes the Google AdMob SDK and displays real interstitial and rewarded ads.</div>
 
 <h2>1. Information collected and processed</h2>
 <table>
@@ -105,7 +105,7 @@
 <tr><td>Data stored on device</td><td>Coins, owned/selected skins, options (particles, screen shake, language, font size, sound effects, background music, track choice), nickname, whether the controls hint has been seen, best survival time, play count, accumulated play time used to space ads, rating prompt status, backup code, last backup time</td><td>Maintaining game progress and providing features</td><td>Browser storage (localStorage) on the user's device. Data is sent to the server when you register in the ranking or use the backup feature</td></tr>
 <tr><td>Ranking data</td><td>Random user ID from Firebase anonymous sign-in, user-entered nickname (up to 12 characters), best survival time (seconds), record update time</td><td>Displaying the global ranking</td><td>Google Firebase (Authentication, Realtime Database)</td></tr>
 <tr><td>Backup data (optional)</td><td>Backup code, gems, owned/selected skins, best records, nickname, settings (particles, screen shake, language), play count, rating prompt status, update time</td><td>Restoring data after reinstalling or changing devices</td><td>Google Firebase (Realtime Database)</td></tr>
-<tr><td>Ad-related information</td><td>IP address, Android advertising ID, app set ID, ad interactions (app opens, taps, video views), and diagnostic data automatically collected by the Google AdMob SDK</td><td>Delivering real interstitial and rewarded ads, measuring performance, preventing fraud</td><td>Google and ad service providers (transmitted over TLS)</td></tr>
+<tr><td>Ad-related information</td><td>IP address (may be used to estimate approximate location), crash logs, Android advertising ID, app set ID, ad interactions (app opens, taps, video views), and diagnostic data automatically collected by the Google AdMob SDK</td><td>Delivering real interstitial and rewarded ads, measuring performance, preventing fraud</td><td>Google and ad service providers (transmitted over TLS)</td></tr>
 <tr><td>Automatically collected information</td><td>IP address, access logs, device and browser information</td><td>Service delivery, security, error prevention</td><td>Service providers such as Google (Firebase, Google Fonts) and Pixabay (background music)</td></tr>
 </table>
 <p>The Operator does not collect information that directly identifies users, such as name, email, phone number, precise location, contact details, or photos, and does not offer Google account linking or social login. Ranking works only through Firebase anonymous (guest) sign-in.</p>
@@ -168,7 +168,7 @@
 
 <p>MewgicPixel（以下「運営者」）はモバイル/Webゲーム <b>EVADE</b>（以下「ゲーム」）を提供し、利用者の個人情報を大切に扱います。本方針は、ゲームがどのような情報をどの目的で扱うかを説明します。</p>
 
-<div class="note">概要: ゲームは会員登録・氏名・メールアドレス・電話番号・位置情報を要求せず、Googleアカウントログイン機能もありません。ランキング機能のために匿名識別子・ニックネーム・最高記録がサーバーに保存されます。バックアップコードを作成すると、ゲームの進行データもサーバーに保存されます。アプリにはGoogle AdMob SDKが含まれ、実際の全文広告・報酬型広告が表示されます。</div>
+<div class="note">概要: ゲームは会員登録・氏名・メールアドレス・電話番号・正確な位置情報を要求せず、Googleアカウントログイン機能もありません。ランキング機能のために匿名識別子・ニックネーム・最高記録がサーバーに保存されます。バックアップコードを作成すると、ゲームの進行データもサーバーに保存されます。アプリにはGoogle AdMob SDKが含まれ、実際の全文広告・報酬型広告が表示されます。</div>
 
 <h2>1. 収集・処理する情報</h2>
 <table>
@@ -176,7 +176,7 @@
 <tr><td>端末内に保存されるデータ</td><td>保有コイン、保有/選択したスキン、設定（パーティクル・画面揺れ・言語・文字サイズ・効果音・BGM・曲の選択）、ニックネーム、操作案内の確認状況、最高生存記録、プレイ回数、広告表示間隔の計算に使う累積プレイ時間、評価依頼状況、バックアップコード、最終バックアップ日時</td><td>ゲームの進行状況の維持、機能提供</td><td>利用者端末のブラウザ保存領域（localStorage）。ランキング登録時またはバックアップ機能の利用時にサーバーへ送信されます</td></tr>
 <tr><td>ランキングデータ</td><td>Firebase匿名ログインで生成された識別子、利用者が入力したニックネーム（最大12文字）、最高生存時間（秒）、記録更新時刻</td><td>世界ランキングの表示</td><td>Google Firebase（Authentication、Realtime Database）</td></tr>
 <tr><td>バックアップデータ（任意）</td><td>バックアップコード、ジェム、所持/選択スキン、最高記録、ニックネーム、設定（パーティクル・画面揺れ・言語）、プレイ回数、評価依頼状況、更新日時</td><td>再インストール・端末変更時のデータ復元</td><td>Google Firebase（Realtime Database）</td></tr>
-<tr><td>広告関連情報</td><td>IPアドレス、Android広告ID、アプリセットID、広告との操作（アプリ起動・タップ・動画視聴）および診断情報など、Google AdMob SDKが自動収集する情報</td><td>実際の全文・報酬型広告の提供、効果測定、不正利用防止</td><td>Googleおよび広告サービス提供者（TLS暗号化で送信）</td></tr>
+<tr><td>広告関連情報</td><td>IPアドレス（おおよその位置の推定に使われる場合があります）、クラッシュログ、Android広告ID、アプリセットID、広告との操作（アプリ起動・タップ・動画視聴）および診断情報など、Google AdMob SDKが自動収集する情報</td><td>実際の全文・報酬型広告の提供、効果測定、不正利用防止</td><td>Googleおよび広告サービス提供者（TLS暗号化で送信）</td></tr>
 <tr><td>自動収集情報</td><td>IPアドレス、アクセスログ、端末・ブラウザ情報</td><td>サービス提供、セキュリティ、エラー防止</td><td>Google（Firebase、Google Fonts）、Pixabay（BGM）などのサービス提供者</td></tr>
 </table>
 <p>運営者は、氏名、メールアドレス、電話番号、正確な位置情報、連絡先、写真など利用者を直接特定できる情報を収集せず、Googleアカウント連携やソーシャルログイン機能も提供しません。ランキングはFirebase匿名（ゲスト）ログインのみで動作します。</p>
